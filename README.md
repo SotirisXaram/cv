@@ -68,6 +68,10 @@ Experienced with **JavaScript, TypeScript, Java, Go, React, Next.js, REST APIs, 
 
 ## 📜 Certifications
 
+- [IBM RAG and Agentic AI Professional Certificate – IBM/Coursera (Dec 2026)](https://coursera.org/verify/professional-cert/87HAMEMO7YZH)  
+- [Build AI Agents using MCP – IBM/Coursera (Nov 2026)](https://coursera.org/verify/WLEY7WB01UA5)  
+- [Agentic AI with LangChain and LangGraph – IBM/Coursera (Sep 2026)](https://coursera.org/verify/3B6CQZMZDNPT)  
+- [Advanced RAG with Vector Databases and Retrievers – IBM/Coursera (Sep 2026)](https://coursera.org/verify/3MDMIUSZNWJX)  
 - [Go – Complete Course on Go (GoLang) Specialization – Packt/Coursera](https://coursera.org/share/e0bee074526536d15fdb012d5cbe7ea1)  
 - [Next.js 15 & React – Udemy](https://www.udemy.com/certificate/UC-a513be6f-de35-495c-9116-09af7e64e2a0/)  
 - [Clean Architecture: Patterns, Practices, and Principles – Pluralsight](./assets/certifications/cleanArch.pdf)  
@@ -125,6 +129,10 @@ A **personal blog** focused on storytelling, reflections, and creative writing. 
 ![DDD](https://img.shields.io/badge/DDD-512BD4?style=flat-square)
 ![Unit Testing](https://img.shields.io/badge/Unit%20Testing-6CC24A?style=flat-square)
 ![Integration Testing](https://img.shields.io/badge/Integration%20Testing-6CC24A?style=flat-square)
+![RAG / Vector Databases](https://img.shields.io/badge/RAG%20%2F%20Vector%20Databases-0F62FE?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-0F62FE?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain%20%2F%20LangGraph-1C3C3C?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-0F62FE?style=flat-square)
 
 ---
 

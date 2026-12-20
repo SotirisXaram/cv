@@ -1,0 +1,24 @@
+# Sotirios Charamidis
+
+> Software Engineer based in Athens, Greece. Full-stack development and scalable web applications (TypeScript, React, Next.js, Node.js, Java, Go, Docker, Kubernetes, AWS). IBM-certified in RAG and Agentic AI.
+
+This is a single-page CV. All content is in static HTML; no JavaScript is required to read it.
+
+## Main page
+- [CV / Resume](https://sotirisxaram.github.io/cv/): Professional summary, experience, education, certifications, projects and skills.
+
+## Profiles
+- [LinkedIn](https://www.linkedin.com/in/sotirioscharamidis)
+- [GitHub](https://github.com/SotirisXaram)
+
+## Certifications (verifiable)
+- [IBM RAG and Agentic AI Professional Certificate (Dec 2026)](https://coursera.org/verify/professional-cert/87HAMEMO7YZH)
+- [Build AI Agents using MCP, IBM (Nov 2026)](https://coursera.org/verify/WLEY7WB01UA5)
+- [Agentic AI with LangChain and LangGraph, IBM (Sep 2026)](https://coursera.org/verify/3B6CQZMZDNPT)
+- [Advanced RAG with Vector Databases and Retrievers, IBM (Sep 2026)](https://coursera.org/verify/3MDMIUSZNWJX)
+
+## Projects
+- [Geety.gr](https://geety.gr)
+- [Locki.me](https://locki.me)
+- [Lost & Found Registry](https://github.com/SotirisXaram/LostAndFound.git)
+- [Angie's Letters](https://angeliquesblogspot.vercel.app/)
